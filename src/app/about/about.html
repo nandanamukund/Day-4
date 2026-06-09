@@ -1,0 +1,25 @@
+<br>
+<div class="container text-center">
+  <div class="row">
+    <div class="col">
+    <img src="anime-characters-celebrating-christmas1.jpg" class="d-block w-100" alt="...">
+
+    </div>
+    <div class="col">
+        <h1>Christmas Feast</h1>
+        <p>A traditional Christmas feast often features a rich, centerpiece roast like turkey, duck, or smoked pork, accompanied by hearty sides like mashed potatoes, roasted vegetables, and a plum cake or yule log for dessert. The specific menu largely depends on regional cultural traditions.</p>
+    </div>
+  </div>
+</div>
+<br>
+<div class="container text-center">
+  <div class="row">
+    @for (item of cardData; track item.id) {
+    <div class="col">
+      <app-cards [data]="item"></app-cards>
+    </div>
+} @empty {
+  <li>There are no items.</li>
+}
+  </div>
+</div>
